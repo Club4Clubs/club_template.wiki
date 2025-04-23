@@ -1,0 +1,6 @@
+---
+type: Sidebar
+
+---
+
+## Sidebar
